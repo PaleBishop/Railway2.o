@@ -1,0 +1,48 @@
+# ═══════════════════════════════════════════════════════
+#  BOREALIS AI BACKEND — Configuration
+# ═══════════════════════════════════════════════════════
+#
+#  1. Copy this file:   cp .env.example .env
+#  2. Fill in ANTHROPIC_API_KEY below
+#  3. Start:            npm start
+#
+#  NEVER commit .env to git (it's in .gitignore)
+# ═══════════════════════════════════════════════════════
+
+# ─── REQUIRED ─────────────────────────────────────────
+
+# 🔑 Anthropic API key  →  console.anthropic.com
+ANTHROPIC_API_KEY=sk-ant-PASTE-YOUR-KEY-HERE
+
+# 🔑 NASA FIRMS MAP_KEY  →  firms.modaps.eosdis.nasa.gov (free)
+NASA_FIRMS_MAP_KEY=e2a17a0d2eb318010aec6d90b24e840d
+
+# ─── OPTIONAL API KEYS ───────────────────────────────
+
+# US Energy Information Administration (free)
+EIA_API_KEY=GaKz3lFbpiptdc23mjFDc3SwrTzAZUHTDkqZZG0g
+
+# AISStream.io — live vessel tracking for Nexus (free tier)
+AISSTREAM_API_KEY=36e1bd15a908dc06a0ba03431a3559f459283e38
+
+# ─── SERVER ───────────────────────────────────────────
+
+# Port — Railway auto-sets this, don't change for Railway deploys
+PORT=3333
+
+# Allowed CORS origins (comma-separated)
+ALLOWED_ORIGINS=https://pyro-borealis-firewatch.com,https://pyro-boeralis-firewatch.com,http://localhost:3000,http://localhost:8080
+
+# ─── AI ───────────────────────────────────────────────
+
+# claude-sonnet-4-5-20250514  — quality + speed balance (~$0.02/chat)
+# claude-haiku-4-5-20251001   — 10× cheaper (~$0.003/chat)
+CLAUDE_MODEL=claude-sonnet-4-5-20250514
+
+# Max response tokens
+MAX_TOKENS=2048
+
+# ─── MODE ─────────────────────────────────────────────
+
+# "production" hides detailed error messages
+NODE_ENV=development
